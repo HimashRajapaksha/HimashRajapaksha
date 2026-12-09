@@ -15,7 +15,7 @@ I am a **AI Engineer at ACBT**, working with **CrunchTimeAI**, based in Sri Lank
 
 I hold a **BSc (Hons) in Information Technology, specializing in Software Engineering**, from **SLIIT**, graduating with **Second Class Honours (Upper Division)**.
 
-My background is in **AI Development, Full Stack Development, Software Engineering, Cloud Technologies, and DevOps**. I now focus on building **AI-powered applications**.
+My background is in **AI Development, Full Stack Development, Software Engineering, Cloud Technologies, and DevOps**. I now focus on building **Most Secured AI-powered applications**.
 
 | | |
 |---|---|
