@@ -1,139 +1,88 @@
-# Hi, I'm Himash Rajapaksha 👋
+# Hi there, I am Himash Rajapaksha 👋
 
-### AI Engineer | Software Engineering Graduate | Full Stack Developer
+![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=A78BFA&width=700&lines=Junior+AI+Engineer+at+ACBT+%7C+CrunchTimeAI;BSc+%28Hons%29+IT+%E2%80%93+Software+Engineering+%40+SLIIT;Generative+AI+%7C+LLMs+%7C+Machine+Learning;Full+Stack+%7C+Cloud+%7C+DevOps)
 
-\<p align="center">
-&#x20; \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1500&color=6E40C9&center=true&vCenter=true&width=650&lines=AI+Engineer+from+Sri+Lanka;Building+AI-Powered+Applications;Software+Engineering+%7C+AI+%7C+Cloud](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=500\&size=22\&pause=1500\&color=6E40C9\&center=true\&vCenter=true\&width=650\&lines=AI+Engineer+from+Sri+Lanka;Building+AI-Powered+Applications;Software+Engineering+%7C+AI+%7C+Cloud)" alt="Typing SVG" />
-\</p>
-
-\<p align="center">
-&#x20; \<a href="[https://www.linkedin.com/in/himashrajapaksha](https://www.linkedin.com/in/himashrajapaksha)">
-&#x20;   \<img src="[https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=flat&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=flat\&logo=linkedin\&logoColor=white)" alt="LinkedIn" />
-&#x20; \</a>
-&#x20; \<a href="mailto\:rajapakshahimash\@gmail.com">
-&#x20;   \<img src="[https://img.shields.io/badge/Email-Contact-D14836?style=flat&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-Contact-D14836?style=flat\&logo=gmail\&logoColor=white)" alt="Email" />
-&#x20; \</a>
-&#x20; \<img src="[https://komarev.com/ghpvc/?username=HimashRajapaksha&label=Profile%20Views&color=6E40C9&style=flat](https://komarev.com/ghpvc/?username=HimashRajapaksha\&label=Profile%20Views\&color=6E40C9\&style=flat)" alt="Profile Views" />
-\</p>
+![Profile Views](https://komarev.com/ghpvc/?username=HimashRajapaksha&label=Profile%20Views&color=6E40C9&style=flat-square)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-6E40C9?style=flat-square)](https://www.linkedin.com/in/himashrajapaksha)
+[![Email](https://img.shields.io/badge/Email-Contact-6E40C9?style=flat-square)](mailto:rajapakshahimash@gmail.com)
+[![Instagram](https://img.shields.io/badge/Instagram-Follow-6E40C9?style=flat-square)](https://www.instagram.com/_himash_rajapaksha_/)
 
 ---
 
-## About Me
+## 👨‍💻 About Me
 
-I'm Himash Rajapaksha, an AI Engineer and Software Engineering graduate from the Sri Lanka Institute of Information Technology (SLIIT).
+I am a **AI Engineer at ACBT**, working with **CrunchTimeAI**, based in Sri Lanka 🇱🇰.
 
-I hold a BSc (Hons) in Information Technology, specializing in Software Engineering, with Second Class Honours - Upper Division.
+I hold a **BSc (Hons) in Information Technology, specializing in Software Engineering**, from **SLIIT**, graduating with **Second Class Honours (Upper Division)**.
 
-Currently, I'm working as a Junior AI Engineer at the Australian College of Business and Technology (ACBT), contributing to AI-driven solutions and working with CrunchTimeAI.
+My background is in **AI Development, Full Stack Development, Software Engineering, Cloud Technologies, and DevOps**. I now focus on building **AI-powered applications**.
 
-With a background in full-stack development, cloud technologies, and software engineering, I'm passionate about building intelligent, scalable, and practical software solutions.
-
-### Current Focus
-
-- Artificial Intelligence and Machine Learning
-- Generative AI and Large Language Model applications
-- AI-powered software development
-- Backend engineering and API development
-- Cloud computing and DevOps
+| | |
+|---|---|
+| 💼 **Role** | AI Engineer at ACBT |
+| 🤝 **Working with** | CrunchTimeAI |
+| 🎓 **Education** | BSc (Hons) in Information Technology (Software Engineering), SLIIT |
+| 🏅 **Qualification** | Second Class Honours (Upper Division) |
+| 📍 **Location** | Sri Lanka |
 
 ---
 
-## Technical Skills
+## 🎯 Current Focus
 
-### AI & Machine Learning
+- 🤖 Artificial Intelligence and Machine Learning
+- ✨ Generative AI and Large Language Models
+- 🧩 Building AI-powered applications
+- ☁️ Cloud technologies and DevOps
 
+---
 
+## 🛠️ Technical Skills
 
+### Languages
 
-\
+![Languages](https://skillicons.dev/icons?i=python,js,ts,java,c,cpp,cs,kotlin,php&theme=dark)
 
+### AI / ML
 
-### Programming Languages
+![AI and ML](https://skillicons.dev/icons?i=tensorflow,sklearn,fastapi&theme=dark)
+![XGBoost](https://img.shields.io/badge/XGBoost-6E40C9?style=flat-square)
+![Google Gemini API](https://img.shields.io/badge/Google_Gemini_API-6E40C9?style=flat-square)
 
+### Frontend and Mobile
 
+![Frontend and Mobile](https://skillicons.dev/icons?i=react,nextjs,vue,svelte,flutter,tailwind&theme=dark)
+![React Native](https://img.shields.io/badge/React_Native-6E40C9?style=flat-square)
 
+### Backend
 
-
-
-
-\
-
-
-### Frontend Development
-
-
-
-
-
-\
-
-
-### Backend Development
-
-
-
-
-
-\
-
+![Backend](https://skillicons.dev/icons?i=nodejs,nestjs,express,spring,dotnet,graphql&theme=dark)
 
 ### Databases
 
+![Databases](https://skillicons.dev/icons?i=postgres,mongodb,mysql,firebase&theme=dark)
+![Microsoft SQL Server](https://img.shields.io/badge/Microsoft_SQL_Server-6E40C9?style=flat-square)
 
+### Cloud and DevOps
 
-
-\
-
-
-### Cloud, DevOps & Tools
-
-
-
-
-
-
-\
-
+![Cloud and DevOps](https://skillicons.dev/icons?i=azure,aws,docker,git,githubactions,linux&theme=dark)
 
 ---
 
-## Featured Projects
+## 📊 GitHub Statistics
 
-### AloeGreen - AI-IoT Aloe Vera Cultivation Platform
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=HimashRajapaksha&show_icons=true&hide_border=true&bg_color=0D1117&title_color=A78BFA&icon_color=6E40C9&text_color=C9D1D9&ring_color=6E40C9)
 
-An AI-powered agricultural platform combining IoT sensors, machine learning, and intelligent monitoring to support Aloe Vera cultivation.
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=HimashRajapaksha&layout=compact&hide_border=true&bg_color=0D1117&title_color=A78BFA&text_color=C9D1D9&langs_count=8)
 
-**Technologies:** React Native, FastAPI, TensorFlow, Scikit-learn, XGBoost, MongoDB, ESP32, MQTT.
-
-### AI Website Audit Tool
-
-An AI-powered website auditing application that analyzes website content and provides intelligent insights using Google's Gemini API.
-
-**Technologies:** Next.js, TypeScript, Google Gemini API, Cheerio, Vercel.
-
-### Fix-It Felix - AI-Powered Repair Guidance Platform
-
-An AI-powered repair guidance platform designed to assist users in identifying issues and finding repair solutions using visual intelligence.
-
-**Technologies:** Claude Vision API, Full Stack Development.
+![GitHub Streak](https://streak-stats.demolab.com/?user=HimashRajapaksha&hide_border=true&background=0D1117&ring=6E40C9&fire=A78BFA&currStreakLabel=A78BFA&sideLabels=C9D1D9&currStreakNum=C9D1D9&sideNums=C9D1D9&dates=8B949E)
 
 ---
 
-## GitHub Statistics
+## 📬 Contact
 
-\<p align="center">
-&#x20; \<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=HimashRajapaksha&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117](https://github-readme-stats.vercel.app/api?username=HimashRajapaksha\&show_icons=true\&theme=tokyonight\&hide_border=true\&bg_color=0D1117)" alt="GitHub Stats" />
-&#x20; \<img width="49%" src="[https://github-readme-streak-stats.herokuapp.com/?user=HimashRajapaksha&theme=tokyonight&hide_border=true&background=0D1117](https://github-readme-streak-stats.herokuapp.com/?user=HimashRajapaksha\&theme=tokyonight\&hide_border=true\&background=0D1117)" alt="GitHub Streak" />
-\</p>
+[![GitHub](https://img.shields.io/badge/GitHub-HimashRajapaksha-6E40C9?style=for-the-badge)](https://github.com/HimashRajapaksha)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Himash_Rajapaksha-6E40C9?style=for-the-badge)](https://www.linkedin.com/in/himashrajapaksha)
+[![Email](https://img.shields.io/badge/Email-rajapakshahimash%40gmail.com-6E40C9?style=for-the-badge)](mailto:rajapakshahimash@gmail.com)
+[![Instagram](https://img.shields.io/badge/Instagram-_himash__rajapaksha_-6E40C9?style=for-the-badge)](https://www.instagram.com/_himash_rajapaksha_/)
 
-\<p align="center">
-&#x20; \<img width="40%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=HimashRajapaksha&theme=tokyonight&layout=compact&hide_border=true&bg_color=0D1117&langs_count=8](https://github-readme-stats.vercel.app/api/top-langs/?username=HimashRajapaksha\&theme=tokyonight\&layout=compact\&hide_border=true\&bg_color=0D1117\&langs_count=8)" alt="Top Languages" />
-\</p>
-
----
-
-## Connect With Me
-
-\<p align="center">   \<a href="[https://www.linkedin.com/in/himashrajapaksha](https://www.linkedin.com/in/himashrajapaksha)">     \<img src="[https://img.shields.io/badge/LinkedIn-Himash_Rajapaksha-0077B5?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-Himash_Rajapaksha-0077B5?style=for-the-badge\&logo=linkedin\&logoColor=white)" alt="LinkedIn" />   \</a>   \<a href="mailto\:rajapakshahimash\@gmail.com">     \<img src="[https://img.shields.io/badge/Gmail-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Gmail-Contact-D14836?style=for-the-badge\&logo=gmail\&logoColor=white)" alt="Gmail" />   \</a>   \<a href="[https://www.instagram.com/\_himash_rajapaksha\_/](https://www.instagram.com/_himash_rajapaksha_/)">     \<img src="[https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge&logo=instagram&logoColor=white](https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge\&logo=instagram\&logoColor=white)" alt="Instagram" />   \</a> \</p>
-
-\<p align="center">   \<img src="[https://capsule-render.vercel.app/api?type=waving&color=6E40C9&height=100&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=6E40C9\&height=100\&section=footer)" alt="Footer" /> \</p>
+![Footer](https://capsule-render.vercel.app/api?type=waving&color=6E40C9&height=100&section=footer)
